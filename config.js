@@ -1,5 +1,1 @@
-// ─────────────────────────────────────────────────────────────────────────────
-//  PASTE YOUR APP LINK BETWEEN THE QUOTES BELOW
-//  (Apps Script → Deploy → Manage deployments → Web app URL — it ends in /exec)
-// ─────────────────────────────────────────────────────────────────────────────
-window.AFTERSTOCK_APP_LINK = 'PASTE_YOUR_APP_LINK_HERE';
+https://script.google.com/macros/s/AKfycbwa4G7GyxGc0WKEmIKtAhmrmX6fY1GVqbkGHhJUDWxDGLmtOE2S5Lpehxjz-ulRpnM-SA/exec
